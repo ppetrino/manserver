@@ -1,0 +1,15 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "dotnet build",
+            "type": "shell",
+            "command": "dotnet",
+            "args": [
+                "build",
+                "${workspaceFolder}/Pattech.LoggingApi.sln"
+            ],
+            "problemMatcher": "$msCompile"
+        }
+    ]
+}
